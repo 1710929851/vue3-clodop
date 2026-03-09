@@ -1,0 +1,107 @@
+{
+  "name": "vue3-clodop",
+  "version": "0.1.0",
+  "description": "C-Lodop 云打印 Vue 3 插件 - 提供类型安全的响应式打印能力",
+  "keywords": [
+    "vue",
+    "vue3",
+    "lodop",
+    "clodop",
+    "print",
+    "printer",
+    "cloud-print",
+    "web-print"
+  ],
+  "author": "江烁烁",
+  "license": "MIT",
+  "homepage": "https://github.com/jiangshuoshuo/vue3-clodop#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jiangshuoshuo/vue3-clodop.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jiangshuoshuo/vue3-clodop/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./types": {
+      "import": {
+        "types": "./dist/types.d.ts",
+        "default": "./dist/types.js"
+      },
+      "require": {
+        "types": "./dist/types.d.cts",
+        "default": "./dist/types.cjs"
+      }
+    },
+    "./loader": {
+      "import": {
+        "types": "./dist/loader.d.ts",
+        "default": "./dist/loader.js"
+      },
+      "require": {
+        "types": "./dist/loader.d.cts",
+        "default": "./dist/loader.cjs"
+      }
+    },
+    "./printer": {
+      "import": {
+        "types": "./dist/printer.d.ts",
+        "default": "./dist/printer.js"
+      },
+      "require": {
+        "types": "./dist/printer.d.cts",
+        "default": "./dist/printer.cjs"
+      }
+    },
+    "./composable": {
+      "import": {
+        "types": "./dist/composable.d.ts",
+        "default": "./dist/composable.js"
+      },
+      "require": {
+        "types": "./dist/composable.d.cts",
+        "default": "./dist/composable.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "build:watch": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "vue": ">=3.2.0"
+  },
+  "peerDependenciesMeta": {
+    "vue": {
+      "optional": false
+    }
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^4.0.18",
+    "vue": "^3.2.0"
+  }
+}
