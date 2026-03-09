@@ -678,7 +678,7 @@ interface PreviewWindowOptions {
   directPrint?: boolean;                // 是否默认直接打印
   width?: number;                       // 窗口宽度
   height?: number;                      // 窗口高度
-  buttonCaption?: string;               // 打印按钮文字
+  buttonCaption?: string;               // 打印按钮文字,用点分隔 示例: "开始打印.关闭"
 }
 ```
 
@@ -1301,7 +1301,7 @@ printer.value
     directPrint: false,                   // 不默认直接打印
     width: 900,                           // 窗口宽度
     height: 700,                          // 窗口高度
-    buttonCaption: '确认打印',             // 打印按钮文字
+    buttonCaption: '确认打印.关闭',             // 打印按钮文字
   })
   .setMode('AUTO_CLOSE_PREWINDOW', 1)     // 打印后自动关闭预览窗口
   .addText({ top: 50, left: 50, width: 500, height: 40, content: '自定义预览窗口示例' })
