@@ -14,13 +14,13 @@
   ],
   "author": "江烁烁",
   "license": "MIT",
-  "homepage": "https://github.com/jiangshuoshuo/vue3-clodop#readme",
+  "homepage": "https://github.com/1710929851/vue3-clodop#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jiangshuoshuo/vue3-clodop.git"
+    "url": "git+https://github.com/1710929851/vue3-clodop.git"
   },
   "bugs": {
-    "url": "https://github.com/jiangshuoshuo/vue3-clodop/issues"
+    "url": "https://github.com/1710929851/vue3-clodop/issues"
   },
   "type": "module",
   "main": "./dist/index.cjs",
